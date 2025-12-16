@@ -1,0 +1,34 @@
+This whole logs.txt is base64, and it's massive...
+
+is there a command that can undo base64 and create an output file...
+
+now that I decoded it using base64 -d encodedfile > newfile...
+
+decoded64.txt is my new file, and it's still a bunch of gobbledegook...
+
+OH! I used 'file' to see its filetype. it's a png. I changed the extension using mv and it resolved to an actual image...
+
+it's got a string at the bottom...
+
+how do I copy this string?
+
+used gimagereader to create the text document
+
+the text was base 16 encoded, but I may have the wrong last few characters
+
+picoCTF{forensics_analysis_is_amazingó#ScG
+
+those last few characters might be encoded differently...
+
+nevermind, I started to delete stuff from the beginning of the string and cyberchef would alternate the end with this string 2561a194}
+
+alltogether I think the string is this...
+
+picoCTF{forensics_analysis_is_amazing2561a194}
+
+or this...
+
+picoCTF{forensics_analysis_is_amazing_2561a194}
+
+
+It was the second one...

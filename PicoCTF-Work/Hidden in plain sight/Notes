@@ -1,0 +1,13 @@
+encoded in base 64 is the following
+
+steghide:
+
+That means it's time to learn about stegonography
+
+Kali doesn't have steghide preinstalled. gonna have to download and install it, and I don't wanna yet.
+
+did a sudo apt update, and now it can find it, so I downloaded it...
+
+that was cool
+
+the password was hidden in the metadata in the 'comment' field encoded in base64, the program to put the password in was called 'steghide'
